@@ -1,8 +1,8 @@
 <img src="banner.svg" width="100%" alt="ПНС Dashboard: оцінки, відмітки, розклад і дедлайни ХНЕУ на одному екрані">
 
-[![Сайт](https://img.shields.io/badge/pns--dashboard.com-21409a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pns-dashboard.com)
+[![Сайт](https://img.shields.io/badge/pns--dashboard.com-8b723e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pns-dashboard.com)
 [![Новини](https://img.shields.io/badge/новини-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/pnsdashboard)
-[![Розширення](https://img.shields.io/github/v/release/PNS-Dashboard/pns-clean-grades?style=for-the-badge&logo=firefoxbrowser&logoColor=white&label=розширення&color=d9531e)](https://github.com/PNS-Dashboard/pns-clean-grades/releases/latest)
+[![Розширення](https://img.shields.io/github/v/release/PNS-Dashboard/pns-clean-grades?style=for-the-badge&logo=firefoxbrowser&logoColor=white&label=розширення&color=8b723e)](https://github.com/PNS-Dashboard/pns-clean-grades/releases/latest)
 
 ## ✨ Що вміє
 

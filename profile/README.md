@@ -25,9 +25,19 @@
 </a>
 </p>
 
-**[Відкрити ПНС Dashboard](https://pns-dashboard.com)**: безкоштовно й без реклами. Реєструєшся, підключаєш ПНС, далі все приходить саме.
-
-- **[Новини](https://t.me/pnsdashboard)**: що нового, канал у Telegram
-- **[ПНС: чисті оцінки](https://github.com/PNS-Dashboard/pns-clean-grades)**: розширення для браузера, ховає зайві курси в оцінках
+<table>
+<tr>
+<td width="60"><picture><img src="dashboard.svg" width="32" align="absmiddle" alt=""></picture></td>
+<td><a href="https://pns-dashboard.com"><b>pns-dashboard.com</b></a><br>безкоштовно й без реклами<picture><img src="wide.svg" width="900" height="1" align="right" alt=""></picture></td>
+</tr>
+<tr>
+<td width="60"><picture><img src="telegram.svg" width="32" align="absmiddle" alt=""></picture></td>
+<td><a href="https://t.me/pnsdashboard"><b>Новини</b></a><br>що нового, канал у Telegram</td>
+</tr>
+<tr>
+<td width="60"><picture><img src="extension.svg" width="32" align="absmiddle" alt=""></picture></td>
+<td><a href="https://github.com/PNS-Dashboard/pns-clean-grades"><b>ПНС: чисті оцінки</b></a><br>розширення для браузера, ховає зайві курси в оцінках</td>
+</tr>
+</table>
 
 <sub>Інтерфейс справжній, дані на картинках вигадані. Студентський проєкт, не пов'язаний з адміністрацією ХНЕУ.</sub>
